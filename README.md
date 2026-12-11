@@ -43,3 +43,9 @@ node --test tests/model.test.mjs
 ```
 
 Manual browser smoke test: open all modules, change sliders, compare historical data with different units, advance/undo a month, reload, save/compare a run, export CSV/JSON, switch themes, and check quiz feedback and mobile layout. 
+
+## From Cloud to Storm redesign
+
+The redesign branch adds an interactive cloud growth experiment, an editorial historical timeline, a keyboard-selectable SVG infrastructure graph, metric-driven mission control, a fictional event dispatch, profit/loss zones, AI request flow, and a chronological postmortem. `storm.css` and `design.mjs` contain the presentation layer. Existing data, scoring, simulation and storage keys are unchanged. Theme is dark by default for new visitors; stored preferences are respected. Motion preference defaults to system; system reduced motion always takes precedence. Visual thresholds are descriptive classroom cues, not new simulation rules. The architecture capacity and homepage unit economics are illustrative. For review, check out the redesign branch and serve locally; main remains the production branch.
+
+Visual checks: slide homepage growth, select all nine architecture nodes via mouse/keyboard, scroll historical chapters, compare projected vs actual mission state, test profit/loss zones, move AI sliders, inspect turning points, and toggle motion/theme/navigation.
