@@ -59,3 +59,7 @@ The review branch now uses a single active stylesheet, `eclipse.css`, with share
 - **Mission Control**: teal-accented simulation workspace, top-level mission status, separate business and infrastructure decision tabs, explicit forecasts, actual metrics/chart/history tabs and postmortem navigation. Hidden panels preserve their controls and values. The simulation engine, scoring, history datasets and saved-run keys are unchanged.
 
 Archive paper and Mission Control use scoped palettes; the shell and general modules share Eclipse. Light mode is supported; the archive remains paper-toned intentionally. No remote fonts or external dependencies are required.
+
+### Animated data rain
+
+Eclipse illustrations now render falling data packets, occasional binary digits, fading trails, and a subtle cloud pulse. The packet count follows the existing illustrative workload level; fall speed responds to calm/warning/critical financial signals. Insolvency leaves a faint static trace. SVG clips the particles to the illustration and the global motion setting and system reduced-motion preference suppress animation. Changing a founder decision does not restart the actual-state cloud animation.
