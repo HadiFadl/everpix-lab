@@ -43,3 +43,23 @@ node --test tests/model.test.mjs
 ```
 
 Manual browser smoke test: open all modules, change sliders, compare historical data with different units, advance/undo a month, reload, save/compare a run, export CSV/JSON, switch themes, and check quiz feedback and mobile layout. 
+
+## From Cloud to Storm redesign
+
+The redesign branch adds an interactive cloud growth experiment, an editorial historical timeline, a keyboard-selectable SVG infrastructure graph, metric-driven mission control, a fictional event dispatch, profit/loss zones, AI request flow, and a chronological postmortem. `storm.css` and `design.mjs` contain the presentation layer. Existing data, scoring, simulation and storage keys are unchanged. Theme is dark by default for new visitors; stored preferences are respected. Motion preference defaults to system; system reduced motion always takes precedence. Visual thresholds are descriptive classroom cues, not new simulation rules. The architecture capacity and homepage unit economics are illustrative. For review, check out the redesign branch and serve locally; main remains the production branch.
+
+Visual checks: slide homepage growth, select all nine architecture nodes via mouse/keyboard, scroll historical chapters, compare projected vs actual mission state, test profit/loss zones, move AI sliders, inspect turning points, and toggle motion/theme/navigation.
+
+## Approved visual direction — Eclipse / Archive / Mission Control
+
+The review branch now uses a single active stylesheet, `eclipse.css`, with shared typography, spacing, semantic color tokens, accessible controls and responsive breakpoints. The older CSS files are retained for reference but are not loaded.
+
+- **Eclipse**: atmospheric violet eclipse illustration, spacious landing page, historical evidence strip, three learning paths and a separate interactive growth experiment.
+- **The Archive**: paper-toned editorial dossier inside the Eclipse shell, serif headlines, documented milestones, source references and historical financial evidence. The cover illustration is explicitly conceptual.
+- **Mission Control**: teal-accented simulation workspace, top-level mission status, separate business and infrastructure decision tabs, explicit forecasts, actual metrics/chart/history tabs and postmortem navigation. Hidden panels preserve their controls and values. The simulation engine, scoring, history datasets and saved-run keys are unchanged.
+
+Archive paper and Mission Control use scoped palettes; the shell and general modules share Eclipse. Light mode is supported; the archive remains paper-toned intentionally. No remote fonts or external dependencies are required.
+
+### Animated data rain
+
+Eclipse illustrations now render falling data packets, occasional binary digits, fading trails, and a subtle cloud pulse. The packet count follows the existing illustrative workload level; fall speed responds to calm/warning/critical financial signals. Insolvency leaves a faint static trace. SVG clips the particles to the illustration and the global motion setting and system reduced-motion preference suppress animation. Changing a founder decision does not restart the actual-state cloud animation.
