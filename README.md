@@ -1,0 +1,45 @@
+# Everpix Lab — Can you save Everpix?
+
+A self-contained interactive university Cloud Computing case study. Independent and unaffiliated with Everpix or AWS.
+
+## Run locally
+
+```sh
+python -m http.server 8000
+```
+
+Open http://localhost:8000/ (ES modules require HTTP; do not open index.html using file://). No packages, backend, account, CDN or paid APIs. All paths are relative and work under a GitHub Pages project subdirectory.
+
+## Publish
+
+In repository Settings → Pages, choose Deploy from a branch, main, / (root). Save. The expected project URL is https://hadifadl.github.io/everpix-lab/ after deployment. The connector does not configure Pages settings.
+
+## Modules
+
+Historical story, representative interactive architecture, original monthly data explorer, 12-turn startup simulator with reproducible events and forecasts, postmortem, saved run comparisons, cloud break-even lab, FinOps playbook, AI economics calculator, knowledge assessment, instructor scenarios, CSV/JSON export and methodology. Browser local storage saves decisions and progress; no information leaves the device.
+
+## Source structure
+
+- index.html: semantic app shell
+- styles.css: responsive light/dark design, reduced motion
+- app.js: module navigation, SVG chart rendering, controls, quizzes and exports
+- model.mjs: pure simulation, seeded events, calculators and score
+- data/*.csv: selected original Everpix metrics
+- data/history.js: local CSV text and original paths (bundled to avoid runtime fetch)
+- tests/model.test.mjs: dependency-free model checks
+
+## Historical source
+
+https://github.com/everpix/Everpix-Intelligence (founders' published business data; individual source links in the methodology). Contemporary reporting corroborates the shutdown and impending bill. Original data are attributed to Everpix; repository code license is not a claim of ownership over third-party data. Monthly aggregate operating expense and cash series are not supplied. Historical metric definitions vary (signup counts vs active accounts, peak subscribers vs conversion, sales vs accrued revenue). The original lifetime P&L has an arithmetic discrepancy; values reproduced as reported.
+
+## Model
+
+All simulation assumptions are fictional and visible in model.mjs and the methodology screen. Annual cohorts separate receipts from recognized monthly revenue; storage accumulates over turns. The simulation does not establish that Everpix could have survived. See methodology for exact limitations and formulas. The score is a heuristic, not calibrated.
+
+## Tests
+
+```sh
+node --test tests/model.test.mjs
+```
+
+Manual browser smoke test: open all modules, change sliders, compare historical data with different units, advance/undo a month, reload, save/compare a run, export CSV/JSON, switch themes, and check quiz feedback and mobile layout. 
